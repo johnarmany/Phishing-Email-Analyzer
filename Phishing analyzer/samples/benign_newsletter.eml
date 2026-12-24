@@ -1,0 +1,21 @@
+X-Test-Note: SYNTHETIC / TEST DATA - not a real email
+From: "Acme Garden Weekly" <newsletter@acmegardens.example>
+Reply-To: newsletter@acmegardens.example
+To: subscriber@example.com
+Subject: Your weekly garden tip: pruning roses
+Date: Mon, 01 Apr 2025 09:00:00 +0000
+Message-ID: <weekly-2025-04-01@acmegardens.example>
+Authentication-Results: acmegardens.example; spf=pass; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+Hello gardener,
+
+This week's tip: prune roses in early spring just above a five-leaflet
+bud facing outward. Water after pruning, and mulch lightly.
+
+Read the full guide at https://acmegardens.example/guides/rose-pruning
+
+You can manage preferences at https://acmegardens.example/preferences
+
+— The Acme Garden Weekly team

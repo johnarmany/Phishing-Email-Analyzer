@@ -1,0 +1,298 @@
+Delivered-To: saranasr3011@gmail.com
+Received: by 2002:a2e:a882:0:b0:3ae:3227:6bb6 with SMTP id m2csp1811135ljq;
+        Thu, 17 Dec 2026 09:38:52 -0800 (PST)
+X-Received: by 2002:a05:6214:494:b0:924:32ae:5ea with SMTP id 6a1803df08f44-9245360c7f2mr53064706d6.56.1797529131861;
+        Thu, 17 Dec 2026 09:38:51 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1797529131; cv=none;
+        d=google.com; s=arc-20260327;
+        b=YISwgwdA/p5TH/sPYdXWzA5fiBGDt5o8ajkl4t8Aht2N3FVFeIOYGfA8wvFEYh3ztL
+         xq0nMtoCsckHxxAMckxebmV33bBRufEaxGXpIXXUVSod/2Zmvlj7iWudIoACMz1N2X9R
+         qSgQmJVVfE/TqhIyY7itKgY3jxhOMspJ/SClt+Erj0cHsqn/Q9YkHfYc/n+K6Wlg4/Vv
+         fvGcBnlCCXii4qdwQE997HBemMyzzCzmi/RdVrrQ6PQP19Jl06QLuMu7gJJ8yzsJnvkm
+         g1Cwak/X83f1QZnhyGmI5AwKZcVwF0w9C0Xw9k1Gde6IYsl9lhuytq3s2eePNu38//4G
+         khaA==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=content-transfer-encoding:list-unsubscribe-post:list-unsubscribe:to
+         :from:subject:message-id:date:mime-version:dkim-signature;
+        bh=mREPkjn+4STTxjb6+Cu1+RRUNzHsRs/+wgiQZcath14=;
+        fh=CciJ3zEmvPrJwWAMMjcecqpoW5NmZlw11/YN2Lfycto=;
+        b=pIqOrj2B9DijGWXOHPi+KcBTE97rbls/BeJRj7KX9/WtlH5JY0O8z0yKit5rGMwFnM
+         RWAjwv+S272F4kWZq4fh42q07TKzJk5q+dGYYZc1yym0Qi2a2BYsCqxQizoNWAznyrg8
+         vwxZ6aj6ZASQJj77lXv/THYU2R2bPI/MztPUWGh9GpjyGQ7Nbgp7oczEgt6dT4jEq39q
+         gS5ab5CK7tCwGorKYjHuMeWTBLaRMkqDuPinIpVNxQzLik2W5Wg20r8CWVCd2FcZ4qTE
+         FJbZt0iSa97+pxodAZMEaJ1+i640dMxMl0k8ZxeiElx9gcl/VIreq5NiMBxAS0Spex33
+         Ifzw==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@depi.gov.eg header.s=dkim header.b=lVr3vwIq;
+       spf=pass (google.com: domain of noreply@depi.gov.eg designates 167.114.101.35 as permitted sender) smtp.mailfrom=noreply@depi.gov.eg;
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=depi.gov.eg
+Return-Path: <noreply@depi.gov.eg>
+Received: from mx.oneoffice.ca (mx.oneoffice.ca. [167.114.101.35])
+        by mx.google.com with ESMTPS id 6a1803df08f44-924357ffb9bsi77566326d6.126.2026.12.17.09.38.51
+        for <saranasr3011@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
+        Thu, 17 Dec 2026 09:38:51 -0800 (PST)
+Received-SPF: pass (google.com: domain of noreply@depi.gov.eg designates 167.114.101.35 as permitted sender) client-ip=167.114.101.35;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@depi.gov.eg header.s=dkim header.b=lVr3vwIq;
+       spf=pass (google.com: domain of noreply@depi.gov.eg designates 167.114.101.35 as permitted sender) smtp.mailfrom=noreply@depi.gov.eg;
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=depi.gov.eg
+DKIM-Signature: v=1; a=rsa-sha256; s=dkim; d=depi.gov.eg; c=relaxed/relaxed;
+	 t=1797520069;
+	h=mime-version:date:message-id:subject:from:to:list-unsubscribe:x-entity-ref-id;
+	bh=mREPkjn+4STTxjb6+Cu1+RRUNzHsRs/+wgiQZcath14=;
+	b=lVr3vwIqL6xdU1zHI9EsJFysZKjD231f6UqS4X9NsQMhmg8/eQB2p+L0gf5u40mZlSzqiBGyfh
+	FKzTFxpsMN2/lxlBSRDDQzLA8f668/X555srbDq7DJm3OYvNvnu96vWiqQWNQMdVnhxBLlwxNN59
+	nNH9QLxSnw7ovHpY3sEQw=
+MIME-Version: 1.0
+Date: Thu, 17 Dec 2026 15:07:49 +0000
+Message-ID: <6b23fac51797520069696917665.6417715a3917cda6e396c80578f5aa331ea4c001@mx.oneoffice.ca>
+Subject: =?UTF-8?Q?=D9=81=D8=B1=D8=B5=D8=A9=20=D9=83=D8=A8=D9=8A=D8=B1?=
+	=?UTF-8?Q?=D8=A9=20=D9=84=D9=84=D8=A7=D9=84=D8=AA=D8=AD=D8=A7=D9=82=20?=
+	=?UTF-8?Q?=D8=A8=D8=A7=D9=84=D8=AF=D9=81=D8=B9=D8=A9=20=D8=A7=D9=84=D8?=
+	=?UTF-8?Q?=AB=D8=A7=D9=84=D8=AB=D8=A9=20=D9=85=D9=86=20=D9=85=D8=A8=D8?=
+	=?UTF-8?Q?=A7=D8=AF=D8=B1=D8=A9=20=D8=A7=D9=84=D8=B1=D9=88=D8=A7=D8=AF?=
+	=?UTF-8?Q?=20=D8=A7=D9=84=D8=B1=D9=82=D9=85=D9=8A=D9=88=D9=86=20=D8=A7?=
+	=?UTF-8?Q?=D9=84=D9=85=D9=86=D8=AD=D8=A9=20=D8=A7=D9=84=D9=85=D8=AC=D8?=
+	=?UTF-8?Q?=A7=D9=86=D9=8A=D8=A9=20=D9=85=D9=86=20=D9=88=D8=B2=D8=A7=D8?=
+	=?UTF-8?Q?=B1=D8=A9=20=D8=A7=D9=84=D8=A7=D8=AA=D8=B5=D8=A7=D9=84=D8=A7?=
+	=?UTF-8?Q?=D8=AA?=
+From: =?UTF-8?Q?DEPI?= <noreply@depi.gov.eg>
+To: <saranasr3011@gmail.com>
+List-Unsubscribe: <https://depi.oneoffice.cloud/unsubscribe?u=db7e3d8f86fda615be7211a6e48e3ecc78d57b27eb8927e29c1422d673322a43>
+X-Entity-Ref-ID: u:db7e3d8f86fda615be7211a6e48e3ecc78d57b27eb8927e29c1422d673322a43
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Return-Path: <bounces@depi.gov.eg>
+Content-Type: multipart/alternative; boundary="boundaryalternative"
+Content-Transfer-Encoding: 7bit
+
+--boundaryalternative
+Content-Type: text/plain; charset=utf-8; format=flowed
+Content-Transfer-Encoding: quoted-printable
+
+=D9=85=D8=A8=D8=A7=D8=AF=D8=B1=D8=A9 "=D8=A7=D9=84=D8=B1=D9=88=D8=A7=D8=AF =
+=D8=A7=D9=84=D8=B1=D9=82=D9=85=D9=8A=D9=88=D9=86" - =D8=A7=D9=84=D8=AF=D9=
+=81=D8=B9=D8=A9 =D8=A7=D9=84=D8=AB=D8=A7=D9=84=D8=AB=D8=A9
+
+=D9=81=D9=8A =D8=A5=D8=B7=D8=A7=D8=B1 =D8=B1=D8=A4=D9=8A=D8=A9 =D9=85=D8=B5=
+=D8=B1 2030=D8=8C =D9=88=D8=A7=D8=B3=D8=AA=D9=83=D9=85=D8=A7=D9=84=D8=A7=D9=
+=8B =D9=84=D9=84=D8=AC=D9=87=D9=88=D8=AF =D8=A7=D9=84=D8=AA=D9=8A =D8=AA=D8=
+=A8=D8=B0=D9=84=D9=87=D8=A7 =D9=88=D8=B2=D8=A7=D8=B1=D8=A9 =D8=A7=D9=84=D8=
+=A7=D8=AA=D8=B5=D8=A7=D9=84=D8=A7=D8=AA =D9=88=D8=AA=D9=83=D9=86=D9=88=D9=
+=84=D9=88=D8=AC=D9=8A=D8=A7 =D8=A7=D9=84=D9=85=D8=B9=D9=84=D9=88=D9=85=D8=
+=A7=D8=AA =D9=84=D8=A5=D8=B9=D8=AF=D8=A7=D8=AF =D9=83=D9=88=D8=A7=D8=AF=D8=
+=B1 =D8=B4=D8=A7=D8=A8=D8=A9 =D9=81=D9=8A =D9=85=D8=AC=D8=A7=D9=84 =D8=A7=
+=D9=84=D8=A7=D8=AA=D8=B5=D8=A7=D9=84=D8=A7=D8=AA =D9=88=D8=AA=D9=83=D9=86=
+=D9=88=D9=84=D9=88=D8=AC=D9=8A=D8=A7 =D8=A7=D9=84=D9=85=D8=B9=D9=84=D9=88=
+=D9=85=D8=A7=D8=AA =D8=A8=D9=85=D8=A7 =D9=8A=D8=AA=D9=88=D8=A7=D9=83=D8=A8 =
+=D9=85=D8=B9 =D9=85=D8=B3=D8=AA=D8=AD=D8=AF=D8=AB=D8=A7=D8=AA =D9=88=D9=85=
+=D8=AA=D8=B7=D9=84=D8=A8=D8=A7=D8=AA =D8=A7=D9=84=D8=AA=D8=AD=D9=88=D9=84 =
+=D8=A7=D9=84=D8=B1=D9=82=D9=85=D9=8A =D9=84=D8=B5=D9=82=D9=84 =D9=85=D9=87=
+=D8=A7=D8=B1=D8=A7=D8=AA =D8=A7=D9=84=D8=B4=D8=A8=D8=A7=D8=A8 =D8=A7=D9=84=
+=D9=85=D8=B5=D8=B1=D9=8A=D8=8C =D8=A3=D8=B7=D9=84=D9=82=D8=AA =D8=A7=D9=84=
+=D9=88=D8=B2=D8=A7=D8=B1=D8=A9 =D8=A7=D9=84=D9=85=D8=A8=D8=A7=D8=AF=D8=B1=
+=D8=A9 =D8=A7=D9=84=D8=B1=D8=A6=D8=A7=D8=B3=D9=8A=D8=A9 =D8=A7=D9=84=D9=85=
+=D8=AC=D8=A7=D9=86=D9=8A=D8=A9 "=D8=A7=D9=84=D8=B1=D9=88=D8=A7=D8=AF =D8=A7=
+=D9=84=D8=B1=D9=82=D9=85=D9=8A=D9=88=D9=86" =D8=A8=D8=A7=D9=84=D8=AA=D8=B9=
+=D8=A7=D9=88=D9=86 =D9=85=D8=B9 =D8=A7=D9=84=D8=A3=D9=83=D8=A7=D8=AF=D9=8A=
+=D9=85=D9=8A=D8=A9 =D8=A7=D9=84=D8=B9=D8=B3=D9=83=D8=B1=D9=8A=D8=A9=D8=8C =
+=D9=88=D8=A7=D9=84=D8=AA=D9=8A =D8=AA=D8=AD=D8=B8=D9=89 =D8=A8=D8=AF=D8=B9=
+=D9=85 =D9=88=D8=A5=D8=B4=D8=B1=D8=A7=D9=81 =D9=85=D8=A8=D8=A7=D8=B4=D8=B1 =
+=D9=85=D9=86 =D8=A7=D9=84=D8=B3=D9=8A=D8=AF =D8=B1=D8=A6=D9=8A=D8=B3 =D8=A7=
+=D9=84=D8=AC=D9=85=D9=87=D9=88=D8=B1=D9=8A=D8=A9=D8=8C =D9=88=D8=AA=D9=86=
+=D8=AF=D8=B1=D8=AC =D8=AA=D8=AD=D8=AA =D9=85=D8=AD=D9=88=D8=B1 "=D8=A8=D9=
+=86=D8=A7=D8=A1 =D8=A7=D9=84=D8=A5=D9=86=D8=B3=D8=A7=D9=86 =D8=A7=D9=84=D9=
+=85=D8=B5=D8=B1=D9=8A".
+
+=D8=AA=D9=85 =D9=81=D8=AA=D8=AD =D8=A8=D8=A7=D8=A8 =D8=A7=D9=84=D8=AA=D8=B3=
+=D8=AC=D9=8A=D9=84 =D9=81=D9=8A =D8=A7=D9=84=D8=AF=D9=81=D8=B9=D8=A9 =D8=A7=
+=D9=84=D8=AB=D8=A7=D9=84=D8=AB=D8=A9 =D9=85=D9=86 =D9=85=D8=A8=D8=A7=D8=AF=
+=D8=B1=D8=A9 "=D8=A7=D9=84=D8=B1=D9=88=D8=A7=D8=AF =D8=A7=D9=84=D8=B1=D9=82=
+=D9=85=D9=8A=D9=88=D9=86" =D8=A7=D9=84=D8=AA=D9=8A =D8=AA=D9=87=D8=AF=D9=81=
+ =D8=A5=D9=84=D9=89 =D8=AA=D9=88=D9=81=D9=8A=D8=B1 =D8=AA=D8=AF=D8=B1=D9=8A=
+=D8=A8 =D9=85=D8=AA=D8=AE=D8=B5=D8=B5 =D9=84=D9=84=D8=B4=D8=A8=D8=A7=D8=A8 =
+=D9=85=D9=86 =D8=B3=D9=86 18 =D8=A5=D9=84=D9=89 32 =D8=B9=D8=A7=D9=85=D9=8B=
+=D8=A7 =D9=85=D9=86 =D9=85=D8=AE=D8=AA=D9=84=D9=81 =D8=A7=D9=84=D8=AA=D8=AE=
+=D8=B5=D8=B5=D8=A7=D8=AA =D8=A7=D9=84=D8=A3=D9=83=D8=A7=D8=AF=D9=8A=D9=85=
+=D9=8A=D8=A9 =D9=88=D8=A7=D9=84=D8=B9=D9=85=D9=84=D9=8A=D8=A9 =D9=88=D9=85=
+=D9=86 =D9=83=D8=A7=D9=81=D8=A9 =D9=85=D8=AD=D8=A7=D9=81=D8=B8=D8=A7=D8=AA =
+=D8=A7=D9=84=D8=AC=D9=85=D9=87=D9=88=D8=B1=D9=8A=D8=A9=D8=8C =D9=81=D9=8A =
+=D8=B9=D8=AF=D8=AF =D9=85=D9=86 =D8=A7=D9=84=D8=AA=D8=AE=D8=B5=D8=B5=D8=A7=
+=D8=AA =D8=A7=D9=84=D8=AA=D9=83=D9=86=D9=88=D9=84=D9=88=D8=AC=D9=8A=D8=A9 =
+=D8=A7=D9=84=D8=A3=D9=83=D8=AB=D8=B1 =D8=B7=D9=84=D8=A8=D9=8B=D8=A7 =D9=81=
+=D9=8A =D8=B3=D9=88=D9=82 =D8=A7=D9=84=D8=B9=D9=85=D9=84 =D8=A7=D9=84=D9=85=
+=D8=AD=D9=84=D9=8A =D9=88=D8=A7=D9=84=D8=B9=D8=A7=D9=84=D9=85=D9=8A.
+
+=F0=9F=8E=93 =D8=A7=D9=84=D8=A8=D8=B1=D8=A7=D9=85=D8=AC =D8=A7=D9=84=D8=A3=
+=D9=83=D8=A7=D8=AF=D9=8A=D9=85=D9=8A=D8=A9 =D9=88=D8=A7=D9=84=D9=85=D9=87=
+=D9=86=D9=8A=D8=A9 =D8=A7=D9=84=D9=85=D8=AA=D8=A7=D8=AD=D8=A9:
+
+=D8=AA=D9=88=D9=81=D8=B1 =D8=A7=D9=84=D9=85=D8=A8=D8=A7=D8=AF=D8=B1=D8=A9 =
+=D8=AB=D9=84=D8=A7=D8=AB=D8=A9 =D8=A8=D8=B1=D8=A7=D9=85=D8=AC =D9=8A=D8=AE=
+=D8=AA=D8=A7=D8=B1 =D8=A7=D9=84=D9=85=D8=AA=D8=AF=D8=B1=D8=A8 =D9=85=D9=86 =
+=D8=A8=D9=8A=D9=86=D9=87=D8=A7 =D8=B9=D9=86=D8=AF =D8=A7=D9=84=D8=AA=D8=B3=
+=D8=AC=D9=8A=D9=84 =D8=B7=D8=A8=D9=82=D9=8B=D8=A7 =D9=84=D8=B4=D8=B1=D9=88=
+=D8=B7 =D9=83=D9=84 =D8=A8=D8=B1=D9=86=D8=A7=D9=85=D8=AC:
+
+=D8=A8=D8=B1=D9=86=D8=A7=D9=85=D8=AC =D8=A7=D9=84=D8=AF=D8=A8=D9=84=D9=88=
+=D9=85 =D8=A7=D9=84=D9=85=D9=83=D8=AB=D9=81 (4 =D8=A3=D8=B4=D9=87=D8=B1).=
+=D8=A8=D8=B1=D9=86=D8=A7=D9=85=D8=AC =D8=A7=D9=84=D8=AF=D8=A8=D9=84=D9=88=
+=D9=85 =D8=A7=D9=84=D9=85=D8=AA=D8=AE=D8=B5=D8=B5 (9 =D8=A3=D8=B4=D9=87=D8=
+=B1).=D8=A8=D8=B1=D9=86=D8=A7=D9=85=D8=AC =D8=A7=D9=84=D9=85=D8=A7=D8=AC=D8=
+=B3=D8=AA=D9=8A=D8=B1 =D8=A7=D9=84=D9=85=D9=87=D9=86=D9=8A (12 =D8=B4=D9=87=
+=D8=B1=D9=8B=D8=A7).
+
+[https://digilians.gov.eg](=F0=9F=8C=90 =D8=A7=D9=84=D9=85=D9=88=D9=82=D8=
+=B9 =D8=A7=D9=84=D8=B1=D8=B3=D9=85=D9=8A =D9=84=D9=84=D8=AA=D8=B3=D8=AC=D9=
+=8A=D9=84) [https://digilians.gov.eg/traningTracks](=F0=9F=93=8B =D8=A7=D9=
+=84=D8=A7=D8=B7=D9=84=D8=A7=D8=B9 =D8=B9=D9=84=D9=89 =D8=A7=D9=84=D8=A8=D8=
+=B1=D8=A7=D9=85=D8=AC =D9=88=D8=A7=D9=84=D8=B4=D8=B1=D9=88=D8=B7) [https://=
+www.facebook.com/digilians](=F0=9F=93=98 =D8=A7=D9=84=D8=B5=D9=81=D8=AD=D8=
+=A9 =D8=A7=D9=84=D8=B1=D8=B3=D9=85=D9=8A=D8=A9 =D8=B9=D9=84=D9=89 =D9=81=D9=
+=8A=D8=B3=D8=A8=D9=88=D9=83)
+
+=E2=9A=A0=EF=B8=8F =D9=85=D9=84=D8=AD=D9=88=D8=B8=D8=A9 =D9=87=D8=A7=D9=85=
+=D8=A9: =D8=B3=D9=8A=D8=AA=D9=85 =D8=BA=D9=84=D9=82 =D8=A8=D8=A7=D8=A8 =D8=
+=A7=D9=84=D8=AA=D8=B3=D8=AC=D9=8A=D9=84 =D9=84=D9=84=D8=AF=D9=81=D8=B9=D8=
+=A9 =D8=A7=D9=84=D8=AB=D8=A7=D9=84=D8=AB=D8=A9 =D9=8A=D9=88=D9=85 =D8=A7=D9=
+=84=D8=AE=D9=85=D9=8A=D8=B3 =D8=A7=D9=84=D9=85=D9=88=D8=A7=D9=81=D9=82 31 =
+=D8=AF=D9=8A=D8=B3=D9=85=D8=A8=D8=B1 2026.
+
+=D9=85=D8=B9 =D8=AA=D8=AD=D9=8A=D8=A7=D8=AA =D9=81=D8=B1=D9=8A=D9=82 =D8=B9=
+=D9=85=D9=84 =D9=85=D8=A8=D8=A7=D8=AF=D8=B1=D8=A9 =D8=A7=D9=84=D8=B1=D9=88=
+=D8=A7=D8=AF =D8=A7=D9=84=D8=B1=D9=82=D9=85=D9=8A=D9=88=D9=86
+
+=D9=88=D8=B2=D8=A7=D8=B1=D8=A9 =D8=A7=D9=84=D8=A7=D8=AA=D8=B5=D8=A7=D9=84=
+=D8=A7=D8=AA =D9=88=D8=AA=D9=83=D9=86=D9=88=D9=84=D9=88=D8=AC=D9=8A=D8=A7 =
+=D8=A7=D9=84=D9=85=D8=B9=D9=84=D9=88=D9=85=D8=A7=D8=AA
+
+--boundaryalternative
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<div style=3D"background-color:#F0F1F3;font-family:'Helvetica Neue', 'Segoe=
+ UI', Helvetica, sans-serif;font-size:15px;line-height:26px;margin:0;color:=
+#444;"><div style=3D"padding:30px;">=C2=A0</div><div style=3D"background-co=
+lor:#fff;padding:30px;max-width:525px;margin:0 auto;border-radius:5px;"><di=
+v style=3D"max-width:650px;margin:20px auto;background-color:#ffffff;border=
+-radius:8px;border:1px solid #e1e5eb;"><div style=3D"background-color:#1a36=
+5d;color:#ffffff;padding:30px 20px;text-align:center;"><h1 style=3D"margin:=
+0;font-size:22px;font-weight:700;">=D9=85=D8=A8=D8=A7=D8=AF=D8=B1=D8=A9 &qu=
+ot;=D8=A7=D9=84=D8=B1=D9=88=D8=A7=D8=AF =D8=A7=D9=84=D8=B1=D9=82=D9=85=D9=
+=8A=D9=88=D9=86&quot; - =D8=A7=D9=84=D8=AF=D9=81=D8=B9=D8=A9 =D8=A7=D9=84=
+=D8=AB=D8=A7=D9=84=D8=AB=D8=A9</h1></div><div style=3D"padding:30px 25px;co=
+lor:#333333;line-height:1.8;font-size:16px;"><p>=D9=81=D9=8A =D8=A5=D8=B7=
+=D8=A7=D8=B1 =D8=B1=D8=A4=D9=8A=D8=A9 =D9=85=D8=B5=D8=B1 2030=D8=8C =D9=88=
+=D8=A7=D8=B3=D8=AA=D9=83=D9=85=D8=A7=D9=84=D8=A7=D9=8B =D9=84=D9=84=D8=AC=
+=D9=87=D9=88=D8=AF =D8=A7=D9=84=D8=AA=D9=8A =D8=AA=D8=A8=D8=B0=D9=84=D9=87=
+=D8=A7 =D9=88=D8=B2=D8=A7=D8=B1=D8=A9 =D8=A7=D9=84=D8=A7=D8=AA=D8=B5=D8=A7=
+=D9=84=D8=A7=D8=AA =D9=88=D8=AA=D9=83=D9=86=D9=88=D9=84=D9=88=D8=AC=D9=8A=
+=D8=A7 =D8=A7=D9=84=D9=85=D8=B9=D9=84=D9=88=D9=85=D8=A7=D8=AA =D9=84=D8=A5=
+=D8=B9=D8=AF=D8=A7=D8=AF =D9=83=D9=88=D8=A7=D8=AF=D8=B1 =D8=B4=D8=A7=D8=A8=
+=D8=A9 =D9=81=D9=8A =D9=85=D8=AC=D8=A7=D9=84 =D8=A7=D9=84=D8=A7=D8=AA=D8=B5=
+=D8=A7=D9=84=D8=A7=D8=AA =D9=88=D8=AA=D9=83=D9=86=D9=88=D9=84=D9=88=D8=AC=
+=D9=8A=D8=A7 =D8=A7=D9=84=D9=85=D8=B9=D9=84=D9=88=D9=85=D8=A7=D8=AA =D8=A8=
+=D9=85=D8=A7 =D9=8A=D8=AA=D9=88=D8=A7=D9=83=D8=A8 =D9=85=D8=B9 =D9=85=D8=B3=
+=D8=AA=D8=AD=D8=AF=D8=AB=D8=A7=D8=AA =D9=88=D9=85=D8=AA=D8=B7=D9=84=D8=A8=
+=D8=A7=D8=AA =D8=A7=D9=84=D8=AA=D8=AD=D9=88=D9=84 =D8=A7=D9=84=D8=B1=D9=82=
+=D9=85=D9=8A =D9=84=D8=B5=D9=82=D9=84 =D9=85=D9=87=D8=A7=D8=B1=D8=A7=D8=AA =
+=D8=A7=D9=84=D8=B4=D8=A8=D8=A7=D8=A8 =D8=A7=D9=84=D9=85=D8=B5=D8=B1=D9=8A=
+=D8=8C =D8=A3=D8=B7=D9=84=D9=82=D8=AA =D8=A7=D9=84=D9=88=D8=B2=D8=A7=D8=B1=
+=D8=A9 =D8=A7=D9=84=D9=85=D8=A8=D8=A7=D8=AF=D8=B1=D8=A9 =D8=A7=D9=84=D8=B1=
+=D8=A6=D8=A7=D8=B3=D9=8A=D8=A9 =D8=A7=D9=84=D9=85=D8=AC=D8=A7=D9=86=D9=8A=
+=D8=A9 <strong>&quot;=D8=A7=D9=84=D8=B1=D9=88=D8=A7=D8=AF =D8=A7=D9=84=D8=
+=B1=D9=82=D9=85=D9=8A=D9=88=D9=86&quot;</strong> =D8=A8=D8=A7=D9=84=D8=AA=
+=D8=B9=D8=A7=D9=88=D9=86 =D9=85=D8=B9 =D8=A7=D9=84=D8=A3=D9=83=D8=A7=D8=AF=
+=D9=8A=D9=85=D9=8A=D8=A9 =D8=A7=D9=84=D8=B9=D8=B3=D9=83=D8=B1=D9=8A=D8=A9=
+=D8=8C =D9=88=D8=A7=D9=84=D8=AA=D9=8A =D8=AA=D8=AD=D8=B8=D9=89 =D8=A8=D8=AF=
+=D8=B9=D9=85 =D9=88=D8=A5=D8=B4=D8=B1=D8=A7=D9=81 =D9=85=D8=A8=D8=A7=D8=B4=
+=D8=B1 =D9=85=D9=86 =D8=A7=D9=84=D8=B3=D9=8A=D8=AF =D8=B1=D8=A6=D9=8A=D8=B3=
+ =D8=A7=D9=84=D8=AC=D9=85=D9=87=D9=88=D8=B1=D9=8A=D8=A9=D8=8C =D9=88=D8=AA=
+=D9=86=D8=AF=D8=B1=D8=AC =D8=AA=D8=AD=D8=AA =D9=85=D8=AD=D9=88=D8=B1 <stron=
+g>&quot;=D8=A8=D9=86=D8=A7=D8=A1 =D8=A7=D9=84=D8=A5=D9=86=D8=B3=D8=A7=D9=86=
+ =D8=A7=D9=84=D9=85=D8=B5=D8=B1=D9=8A&quot;</strong>.</p><div style=3D"back=
+ground-color:#ebf8ff;border-right:4px solid #3182ce;padding:16px 20px;margi=
+n:20px 0;border-radius:4px;">=D8=AA=D9=85 =D9=81=D8=AA=D8=AD =D8=A8=D8=A7=
+=D8=A8 =D8=A7=D9=84=D8=AA=D8=B3=D8=AC=D9=8A=D9=84 =D9=81=D9=8A <strong>=D8=
+=A7=D9=84=D8=AF=D9=81=D8=B9=D8=A9 =D8=A7=D9=84=D8=AB=D8=A7=D9=84=D8=AB=D8=
+=A9</strong> =D9=85=D9=86 =D9=85=D8=A8=D8=A7=D8=AF=D8=B1=D8=A9 &quot;=D8=A7=
+=D9=84=D8=B1=D9=88=D8=A7=D8=AF =D8=A7=D9=84=D8=B1=D9=82=D9=85=D9=8A=D9=88=
+=D9=86&quot; =D8=A7=D9=84=D8=AA=D9=8A =D8=AA=D9=87=D8=AF=D9=81 =D8=A5=D9=84=
+=D9=89 =D8=AA=D9=88=D9=81=D9=8A=D8=B1 =D8=AA=D8=AF=D8=B1=D9=8A=D8=A8 =D9=85=
+=D8=AA=D8=AE=D8=B5=D8=B5 =D9=84=D9=84=D8=B4=D8=A8=D8=A7=D8=A8 =D9=85=D9=86 =
+=D8=B3=D9=86 <strong>18 =D8=A5=D9=84=D9=89 32 =D8=B9=D8=A7=D9=85=D9=8B=D8=
+=A7</strong> =D9=85=D9=86 =D9=85=D8=AE=D8=AA=D9=84=D9=81 =D8=A7=D9=84=D8=AA=
+=D8=AE=D8=B5=D8=B5=D8=A7=D8=AA =D8=A7=D9=84=D8=A3=D9=83=D8=A7=D8=AF=D9=8A=
+=D9=85=D9=8A=D8=A9 =D9=88=D8=A7=D9=84=D8=B9=D9=85=D9=84=D9=8A=D8=A9 =D9=88=
+=D9=85=D9=86 =D9=83=D8=A7=D9=81=D8=A9 =D9=85=D8=AD=D8=A7=D9=81=D8=B8=D8=A7=
+=D8=AA =D8=A7=D9=84=D8=AC=D9=85=D9=87=D9=88=D8=B1=D9=8A=D8=A9=D8=8C =D9=81=
+=D9=8A =D8=B9=D8=AF=D8=AF =D9=85=D9=86 =D8=A7=D9=84=D8=AA=D8=AE=D8=B5=D8=B5=
+=D8=A7=D8=AA =D8=A7=D9=84=D8=AA=D9=83=D9=86=D9=88=D9=84=D9=88=D8=AC=D9=8A=
+=D8=A9 =D8=A7=D9=84=D8=A3=D9=83=D8=AB=D8=B1 =D8=B7=D9=84=D8=A8=D9=8B=D8=A7 =
+=D9=81=D9=8A =D8=B3=D9=88=D9=82 =D8=A7=D9=84=D8=B9=D9=85=D9=84 =D8=A7=D9=84=
+=D9=85=D8=AD=D9=84=D9=8A =D9=88=D8=A7=D9=84=D8=B9=D8=A7=D9=84=D9=85=D9=8A. =
+</div><div style=3D"background-color:#f8fafc;border:1px solid #e2e8f0;borde=
+r-radius:6px;padding:18px 20px;margin:20px 0;"><div style=3D"color:#1a365d;=
+font-size:17px;font-weight:bold;margin-top:0;margin-bottom:12px;">=F0=9F=8E=
+=93 =D8=A7=D9=84=D8=A8=D8=B1=D8=A7=D9=85=D8=AC =D8=A7=D9=84=D8=A3=D9=83=D8=
+=A7=D8=AF=D9=8A=D9=85=D9=8A=D8=A9 =D9=88=D8=A7=D9=84=D9=85=D9=87=D9=86=D9=
+=8A=D8=A9 =D8=A7=D9=84=D9=85=D8=AA=D8=A7=D8=AD=D8=A9:</div><p style=3D"marg=
+in:0 0 10px 0;color:#4a5568;font-size:15px;">=D8=AA=D9=88=D9=81=D8=B1 =D8=
+=A7=D9=84=D9=85=D8=A8=D8=A7=D8=AF=D8=B1=D8=A9 =D8=AB=D9=84=D8=A7=D8=AB=D8=
+=A9 =D8=A8=D8=B1=D8=A7=D9=85=D8=AC =D9=8A=D8=AE=D8=AA=D8=A7=D8=B1 =D8=A7=D9=
+=84=D9=85=D8=AA=D8=AF=D8=B1=D8=A8 =D9=85=D9=86 =D8=A8=D9=8A=D9=86=D9=87=D8=
+=A7 =D8=B9=D9=86=D8=AF =D8=A7=D9=84=D8=AA=D8=B3=D8=AC=D9=8A=D9=84 =D8=B7=D8=
+=A8=D9=82=D9=8B=D8=A7 =D9=84=D8=B4=D8=B1=D9=88=D8=B7 =D9=83=D9=84 =D8=A8=D8=
+=B1=D9=86=D8=A7=D9=85=D8=AC:</p><ul style=3D"margin:0;padding-right:20px;">=
+<li style=3D"margin-bottom:8px;color:#2d3748;"><strong>=D8=A8=D8=B1=D9=86=
+=D8=A7=D9=85=D8=AC =D8=A7=D9=84=D8=AF=D8=A8=D9=84=D9=88=D9=85 =D8=A7=D9=84=
+=D9=85=D9=83=D8=AB=D9=81</strong> (4 =D8=A3=D8=B4=D9=87=D8=B1).</li><li sty=
+le=3D"margin-bottom:8px;color:#2d3748;"><strong>=D8=A8=D8=B1=D9=86=D8=A7=D9=
+=85=D8=AC =D8=A7=D9=84=D8=AF=D8=A8=D9=84=D9=88=D9=85 =D8=A7=D9=84=D9=85=D8=
+=AA=D8=AE=D8=B5=D8=B5</strong> (9 =D8=A3=D8=B4=D9=87=D8=B1).</li><li style=
+=3D"margin-bottom:8px;color:#2d3748;"><strong>=D8=A8=D8=B1=D9=86=D8=A7=D9=
+=85=D8=AC =D8=A7=D9=84=D9=85=D8=A7=D8=AC=D8=B3=D8=AA=D9=8A=D8=B1 =D8=A7=D9=
+=84=D9=85=D9=87=D9=86=D9=8A</strong> (12 =D8=B4=D9=87=D8=B1=D9=8B=D8=A7).</=
+li></ul></div><div style=3D"background-color:#f7fafc;border:1px solid #e2e8=
+f0;border-radius:6px;padding:20px;margin:25px 0;text-align:center;"><a targ=
+et=3D"_blank" href=3D"https://digilians.gov.eg" style=3D"color:#ffffff!impo=
+rtant;text-decoration:none;padding:12px 24px;font-size:15px;font-weight:bol=
+d;border-radius:5px;display:inline-block;margin:8px 5px;background-color:#2=
+b6cb0;">=F0=9F=8C=90 =D8=A7=D9=84=D9=85=D9=88=D9=82=D8=B9 =D8=A7=D9=84=D8=
+=B1=D8=B3=D9=85=D9=8A =D9=84=D9=84=D8=AA=D8=B3=D8=AC=D9=8A=D9=84</a> <a tar=
+get=3D"_blank" href=3D"https://digilians.gov.eg/traningTracks" style=3D"col=
+or:#ffffff!important;text-decoration:none;padding:12px 24px;font-size:15px;=
+font-weight:bold;border-radius:5px;display:inline-block;margin:8px 5px;back=
+ground-color:#dd6b20;">=F0=9F=93=8B =D8=A7=D9=84=D8=A7=D8=B7=D9=84=D8=A7=D8=
+=B9 =D8=B9=D9=84=D9=89 =D8=A7=D9=84=D8=A8=D8=B1=D8=A7=D9=85=D8=AC =D9=88=D8=
+=A7=D9=84=D8=B4=D8=B1=D9=88=D8=B7</a> <a target=3D"_blank" href=3D"https://=
+www.facebook.com/digilians" style=3D"color:#ffffff!important;text-decoratio=
+n:none;padding:12px 24px;font-size:15px;font-weight:bold;border-radius:5px;=
+display:inline-block;margin:8px 5px;background-color:#1877f2;">=F0=9F=93=98=
+ =D8=A7=D9=84=D8=B5=D9=81=D8=AD=D8=A9 =D8=A7=D9=84=D8=B1=D8=B3=D9=85=D9=8A=
+=D8=A9 =D8=B9=D9=84=D9=89 =D9=81=D9=8A=D8=B3=D8=A8=D9=88=D9=83</a> </div><d=
+iv style=3D"background-color:#fff5f5;border:1px solid #fed7d7;border-right:=
+4px solid #e53e3e;padding:15px 20px;margin:25px 0;border-radius:4px;font-si=
+ze:16px;">=E2=9A=A0=EF=B8=8F <strong>=D9=85=D9=84=D8=AD=D9=88=D8=B8=D8=A9 =
+=D9=87=D8=A7=D9=85=D8=A9:</strong> =D8=B3=D9=8A=D8=AA=D9=85 =D8=BA=D9=84=D9=
+=82 =D8=A8=D8=A7=D8=A8 =D8=A7=D9=84=D8=AA=D8=B3=D8=AC=D9=8A=D9=84 =D9=84=D9=
+=84=D8=AF=D9=81=D8=B9=D8=A9 =D8=A7=D9=84=D8=AB=D8=A7=D9=84=D8=AB=D8=A9 =D9=
+=8A=D9=88=D9=85 <span style=3D"color:#c53030;font-weight:bold;">=D8=A7=D9=
+=84=D8=AE=D9=85=D9=8A=D8=B3 =D8=A7=D9=84=D9=85=D9=88=D8=A7=D9=81=D9=82 31 =
+=D8=AF=D9=8A=D8=B3=D9=85=D8=A8=D8=B1 2026</span>. </div></div><div style=3D=
+"text-align:center;font-size:14px;color:#4a5568;background-color:#f7fafc;pa=
+dding:22px 20px;border-top:1px solid #edf2f7;line-height:1.6;"><p style=3D"=
+margin:0;"><strong>=D9=85=D8=B9 =D8=AA=D8=AD=D9=8A=D8=A7=D8=AA =D9=81=D8=B1=
+=D9=8A=D9=82 =D8=B9=D9=85=D9=84 =D9=85=D8=A8=D8=A7=D8=AF=D8=B1=D8=A9 =D8=A7=
+=D9=84=D8=B1=D9=88=D8=A7=D8=AF =D8=A7=D9=84=D8=B1=D9=82=D9=85=D9=8A=D9=88=
+=D9=86</strong><br><span style=3D"font-size:13px;color:#718096;">=D9=88=D8=
+=B2=D8=A7=D8=B1=D8=A9 =D8=A7=D9=84=D8=A7=D8=AA=D8=B5=D8=A7=D9=84=D8=A7=D8=
+=AA =D9=88=D8=AA=D9=83=D9=86=D9=88=D9=84=D9=88=D8=AC=D9=8A=D8=A7 =D8=A7=D9=
+=84=D9=85=D8=B9=D9=84=D9=88=D9=85=D8=A7=D8=AA</span></p></div></div></div><=
+div style=3D"padding:30px;">=C2=A0<img src=3D"http://localhost:9000/campaig=
+n/2e2a965a-1501-4dc9-9c6b-f8ba5759a691/00000000-0000-0000-0000-000000000000=
+/px.png" alt=3D"" style=3D"max-width:100%;height:auto;"/></div></div>
+
+--boundaryalternative--
+

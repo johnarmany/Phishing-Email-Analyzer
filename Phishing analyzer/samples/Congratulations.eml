@@ -1,0 +1,89 @@
+Delivered-To: saranasr3011@gmail.com
+Received: by 2002:a2e:bcca:0:b0:3ae:3227:6bb6 with SMTP id z10csp133645ljp;
+        Mon, 21 Dec 2026 16:42:53 -0800 (PST)
+X-Forwarded-Encrypted: i=2; AL+hErHUrMPe0uMchq306Nl26DiDTYObm0MHrP9udyHFODEWzsE3b5KUGhXFiIa5smrG6guTnITA5axl8xv8SWo=@gmail.com
+X-Received: by 2002:a05:6870:a114:b0:519:83a3:3da6 with SMTP id 586e51a60fabf-51a791a9278mr346932fac.54.1797900172852;
+        Mon, 21 Dec 2026 16:42:52 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1797900172; cv=none;
+        d=google.com; s=arc-20260327;
+        b=KK3w8gky5T28gwc7+7ngfwnshGyaaSRo4a4nJr0wj/SBs1sTEgnm/Txz/EponIKvWK
+         XrXGynrv+XKfvamvXyoLJUhN4VEdxzV7DGgIkkRcXx+I7OmB9gtMrnhvl7JsDZ+DloS5
+         9zTsx1k7Cw8JITlQXRZqnAkE5HSraCkjvQ9P5tPDQieoc+SSZ80x8NvhTjfyHnNepKPp
+         BbRWiQjvET2nVzEI1/qIqx7VXr7iuNqKzSychNI4rgCDqiLQagG2OvBZXPjT3Me7acEv
+         NLyJTTUiT62rTlm/laYUAq1Dg+wb4Ri6xO54dsjZGd7kdHTxFb1riSAtr3vEqsXYzy0V
+         gCFQ==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=reply-to:date:from:to:subject:content-description
+         :content-transfer-encoding:mime-version:dkim-signature:message-id;
+        bh=630H2Ne0XOYIW9GKDAk+/9g+d4eJV1oFKR3hNPNipdc=;
+        fh=x9v/mMayQx7siGsRBDe5iwtEF3W16BngCCtTRjDl1OQ=;
+        b=OM4Xy+u2NqTpqXrPzY6uCvcLDXc627OYKisAe5iSEss0V+ml47Lfh/rB9Snb5kpb8p
+         EkMwi7lcfYX/6O5Q4RAVKbxx/m+2zEfFUdA3aTfqzYG/jwR+QYE5JJKhtd6GC5dhGJR0
+         UZyrx3XVIgt6FA2AxfZYHIhndQ7iRRhXK70VB4RMsExod/uLFnGJT8ahoZJ/pRJoQGqY
+         xY7C7/862aUBWMh7w0Lcm0gT+bwm7pWcStDGNmGKRD/6Vr0DFCUJ+tCNyahoO0GEFV4N
+         VlTTXnc9BREQXoHLHWmjc8WYpz/VjzHdpTArqKdoWEwRH+S/Q9ZWw5Su61H2dSpR3Ii3
+         CJZQ==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@ultra-maritime.com header.s=default header.b=BqWFLmJu;
+       spf=fail (google.com: domain of mkettaneh@ultra-maritime.com does not designate 144.208.65.48 as permitted sender) smtp.mailfrom=mkettaneh@ultra-maritime.com;
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=ultra-maritime.com
+Return-Path: <mkettaneh@ultra-maritime.com>
+Received: from vps38466.inmotionhosting.com (vps38466.inmotionhosting.com. [144.208.65.48])
+        by mx.google.com with ESMTPS id 586e51a60fabf-512f8bd546csi12140205fac.253.2026.12.21.16.42.52
+        (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
+        Mon, 21 Dec 2026 16:42:52 -0800 (PST)
+Received-SPF: fail (google.com: domain of mkettaneh@ultra-maritime.com does not designate 144.208.65.48 as permitted sender) client-ip=144.208.65.48;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@ultra-maritime.com header.s=default header.b=BqWFLmJu;
+       spf=fail (google.com: domain of mkettaneh@ultra-maritime.com does not designate 144.208.65.48 as permitted sender) smtp.mailfrom=mkettaneh@ultra-maritime.com;
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=ultra-maritime.com
+Message-ID: <6b29c78c.5137bdf8.36063.f4f7SMTPIN_ADDED_MISSING@mx.google.com>
+DKIM-Signature: v=1; a=rsa-sha256; q=dns/txt; c=relaxed/relaxed;
+	d=ultra-maritime.com; s=default; h=Reply-To:Date:From:To:Subject:
+	Content-Description:Content-Transfer-Encoding:MIME-Version:Content-Type:
+	Sender:Message-ID:Cc:Content-ID:Resent-Date:Resent-From:Resent-Sender:
+	Resent-To:Resent-Cc:Resent-Message-ID:In-Reply-To:References:List-Id:
+	List-Help:List-Unsubscribe:List-Unsubscribe-Post:List-Subscribe:List-Post:
+	List-Owner:List-Archive; bh=630H2Ne0XOYIW9GKDAk+/9g+d4eJV1oFKR3hNPNipdc=; b=B
+	qWFLmJuYvPyIF2i0Ls9RUg8+q9DigexaS+rH05+rQrAxdrFKLSHOCyoJYEDmW8V6csW4ANTcpc8y0
+	7f1thcz1pkZXh7uQKHgFnfopelznre6W9WbAyH7aUYEiXtJ3bQu3JMcVA55g44wddeSmuJ+oQr74o
+	vXXNA0mPR447qG9oHx38RrAJ1E5N7MTlh5JX9xV7lR7Wh/X991a+5VF3QQ4KbL4U0svz+NTGwYk+k
+	+KfxN8R/o6jgXHoIjw1tDivDuSwfZPd5yXraX/rL2EuLSthehBxci2GkD3xI/llIMubHjgzei4rYk
+	v6+Hf44J32eFSszn04ih+C7WWNxnyTcUg==;
+Received: from [119.13.156.74] (port=29786 helo=[192.168.0.100])
+	by vps38466.inmotionhosting.com with esmtpsa  (TLS1) tls TLS_DHE_RSA_WITH_AES_256_CBC_SHA
+	(Exim 4.100.3)
+	(envelope-from <mkettaneh@ultra-maritime.com>)
+	id 1xeZxh-00000007yv5-0Ehh;
+	Fri, 18 Dec 2026 18:33:38 +0300
+Content-Type: text/plain; charset="iso-8859-1"
+MIME-Version: 1.0
+Content-Transfer-Encoding: quoted-printable
+Content-Description: Mail message body
+Subject: Congratulations
+To: Recipients <mkettaneh@ultra-maritime.com>
+From: Mavis <mkettaneh@ultra-maritime.com>
+Date: Fri, 18 Dec 2026 22:33:17 +0700
+Reply-To: nczykis@gmail.com
+X-AntiAbuse: This header was added to track abuse, please include it with any abuse report
+X-AntiAbuse: Primary Hostname - vps38466.inmotionhosting.com
+X-AntiAbuse: Original Domain - gmail.com
+X-AntiAbuse: Originator/Caller UID/GID - [47 12] / [47 12]
+X-AntiAbuse: Sender Address Domain - ultra-maritime.com
+X-Get-Message-Sender-Via: vps38466.inmotionhosting.com: authenticated_id: mkettaneh@ultra-maritime.com
+X-Authenticated-Sender: vps38466.inmotionhosting.com: mkettaneh@ultra-maritime.com
+
+How are you doing, I am Mrs. Mavis Wanczyk, the Mega Millions jackpot winne=
+r of $758 million. I have chosen to donate a total of $3,500,000 to five ra=
+ndomly selected individuals. Your email was selected through a random drawi=
+ng.
+
+Please find your donation code below:
+
+DONATION CODE: DEC209387
+
+Kindly reply with the donation code to proceed.
+
+Regards,
+Mrs. Mavis L. Wanczyk

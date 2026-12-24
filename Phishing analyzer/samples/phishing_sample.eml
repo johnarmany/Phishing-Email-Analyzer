@@ -1,0 +1,39 @@
+X-Test-Note: SYNTHETIC / TEST DATA - deliberately crafted phishing example
+From: "PayPal Security" <security@paypal-verify-account.example>
+Reply-To: "Recovery Team" <recovery@mail-paypal-check.example>
+To: victim@example.com
+Subject: URGENT: Your PayPal account has been suspended!
+Date: Tue, 01 Apr 2025 03:12:45 +0000
+Message-ID: <20250401031245.phish@paypal-verify-account.example>
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="====b1===="
+
+--====b1====
+Content-Type: text/plain; charset="utf-8"
+
+Dear customer,
+
+We detected unusual activity on your account and it has been suspended.
+You must verify your account within 24 hours or it will be permanently
+closed. Confirm your password and billing details immediately at:
+
+https://paypal.com.account-review-portal.example/login?id=8842
+
+Failure to act now will result in account deletion.
+
+PayPal Security Team
+
+--====b1====
+Content-Type: text/html; charset="utf-8"
+
+<html><body>
+<p>Dear customer,</p>
+<p>We detected unusual activity on your account and it has been <b>suspended</b>.
+You must verify your account within 24 hours or it will be permanently closed.
+Confirm your password and billing details immediately:</p>
+<p><a href="https://paypal.com.account-review-portal.example/login?id=8842">https://paypal.com/verify</a></p>
+<p>Failure to act now will result in account deletion.</p>
+<p>— PayPal Security Team</p>
+</body></html>
+
+--====b1====--
