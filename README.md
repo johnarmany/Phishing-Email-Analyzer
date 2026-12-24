@@ -1,63 +1,64 @@
 # Phishing Email Analyzer
 
 <p align="center">
-  <strong>A beginner-friendly desktop tool for reviewing suspicious emails.</strong><br>
-  See the signals, understand the evidence, and make a more informed decision.
+  <strong>Understand suspicious emails with clear, explainable evidence.</strong><br>
+  A desktop app for inspecting email headers, links, authentication results, and risk signals.
 </p>
 
 <p align="center">
-  <a href="https://github.com/johnarmany/Phishing-Email-Analyzer/tree/main/Phishing%20analyzer"><img alt="Open the application folder" src="https://img.shields.io/badge/Open-Application%20Folder-2ea44f?style=for-the-badge"></a>
-  <a href="https://github.com/johnarmany/Phishing-Email-Analyzer/blob/main/Phishing%20analyzer/README.md"><img alt="Read the full guide" src="https://img.shields.io/badge/Read-Full%20Guide-0969da?style=for-the-badge"></a>
-  <a href="https://github.com/johnarmany/Phishing-Email-Analyzer/issues/new"><img alt="Get help or report a problem" src="https://img.shields.io/badge/Need%20Help%3F-Open%20an%20Issue-d73a4a?style=for-the-badge"></a>
+  <a href="https://github.com/johnarmany/Phishing-Email-Analyzer"><img alt="View on GitHub" src="https://img.shields.io/badge/View-GitHub-181717?style=for-the-badge&logo=github"></a>
+  <a href="https://github.com/johnarmany/Phishing-Email-Analyzer/issues/new"><img alt="Report an issue" src="https://img.shields.io/badge/Report-Issue-d73a4a?style=for-the-badge"></a>
 </p>
 
-## Start here
+<p align="center">
+  <img alt="Python 3.10+" src="https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white">
+  <img alt="PySide6 desktop app" src="https://img.shields.io/badge/UI-PySide6-41CD52">
+  <img alt="Explainable analysis" src="https://img.shields.io/badge/Analysis-Explainable-6f42c1">
+</p>
 
-The application and its detailed guide are inside **[Phishing analyzer](Phishing%20analyzer/)**.
+## What it does
 
-1. Download or clone this repository.
-2. Open the `Phishing analyzer` folder in a terminal.
-3. Follow the [full setup and usage guide](Phishing%20analyzer/README.md).
+Analyze raw email or `.eml` files with static, explainable rules. Review sender details, SPF/DKIM/DMARC results, links, findings, and recommended next steps. Save local history and export reports as HTML, text, or JSON.
 
-If you already have Python 3.10 or newer installed, the commands to run from inside that folder are:
+**Safety:** links are not opened or fetched, attachments are not opened, and email content is not executed. The optional domain check runs only when you choose it and contacts registration and DNS services.
 
-```bash
+## Get started
+
+You are already at the project folder. With Python 3.10 or newer installed, open a terminal in this repository and run:
+
+**Windows PowerShell:**
+
+```powershell
 python -m venv .venv
-```
-
-Activate the environment:
-
-- **Windows PowerShell:** `.\.venv\Scripts\Activate.ps1`
-- **macOS/Linux:** `source .venv/bin/activate`
-
-Then install and start the app:
-
-```bash
+.\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 python main.py
 ```
 
-## What’s included
+**macOS / Linux:**
 
-- A desktop interface for opening `.eml` files or pasting raw email.
-- Explainable findings about senders, authentication, message content, and links.
-- Optional, user-started domain registration and DNS checks.
-- Sample emails, report exports, and local analysis history.
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+python main.py
+```
 
-Email analysis is static: the app does not open links, open attachments, or execute email content. Scores are clues for review, not proof that an email is safe or malicious.
+To use the app, open an `.eml` file or paste the complete email (including headers), then choose **Analyze email**. The included **Samples** button loads example messages.
 
-## Repository map
+## Project folders
 
 ```text
 Phishing-Email-Analyzer/
-└── Phishing analyzer/
-    ├── analyzer/       Analysis and report logic
-    ├── gui/            Desktop interface
-    ├── samples/        Example email files
-    ├── tests/          Automated tests
-    ├── main.py         App entry point
-    ├── requirements.txt
-    └── README.md       Full guide
+├── analyzer/       Email parsing, analysis rules, scoring, and reports
+├── gui/            Desktop interface
+├── samples/        Example .eml files
+├── tests/          Automated tests
+├── main.py         App entry point
+├── requirements.txt
+└── README.md       This guide
 ```
 
-For setup details, features, limitations, and tests, continue to the [full guide](Phishing%20analyzer/README.md).
+Run the tests with `pytest -q`.
+
+A risk score is a clue for review, not proof that a message is malicious or safe. See the code and limitations in the folders above; verify important requests through a trusted channel.
