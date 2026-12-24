@@ -1,83 +1,118 @@
-# Phishing Email Detection & Analyzer
+# Phishing Email Analyzer
 
-Static, explainable analysis of suspicious emails. No links are fetched,
-no attachments are opened, no content is executed. Every risk decision
-comes from a named rule with a points value and visible evidence.
+<p align="center">
+  <strong>Understand suspicious emails with clear, explainable evidence.</strong><br>
+  A desktop tool for inspecting email headers, links, authentication results, and risk signals.
+</p>
 
-## Setup
+<p align="center">
+  <a href="https://github.com/johnarmany/Phishing-Email-Analyzer/tree/main/Phishing%20analyzer"><img alt="Open project" src="https://img.shields.io/badge/Explore-Project-2ea44f?style=for-the-badge"></a>
+  <a href="https://github.com/johnarmany/Phishing-Email-Analyzer"><img alt="View on GitHub" src="https://img.shields.io/badge/View-GitHub-181717?style=for-the-badge&logo=github"></a>
+  <a href="https://github.com/johnarmany/Phishing-Email-Analyzer/issues/new"><img alt="Report an issue" src="https://img.shields.io/badge/Report-Issue-d73a4a?style=for-the-badge"></a>
+</p>
 
-    python -m venv .venv
-    . .venv/bin/activate        # or .venv\Scripts\activate on Windows
-    pip install -r requirements.txt
+<p align="center">
+  <img alt="Python 3.10+" src="https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white">
+  <img alt="PySide6 desktop app" src="https://img.shields.io/badge/UI-PySide6-41CD52">
+  <img alt="Explainable analysis" src="https://img.shields.io/badge/Analysis-Explainable-6f42c1">
+</p>
 
-## Run
+---
 
-    python main.py
+## What it does
 
-Drop an `.eml` file on the window, click **Open .eml** (Ctrl+O), or paste the
-raw email with its full headers and click **Analyze email** (Ctrl+Enter).
-**Samples** loads the two synthetic examples.
+Phishing Email Analyzer performs **static, rule-based analysis** of raw email or `.eml` files. It highlights signals that may deserve attention and shows the rule and evidence behind each finding.
 
-- **Overview**: sender fields, SPF / DKIM / DMARC, and the main reasons
-- **Findings**: every triggered rule with points and evidence
-- **Links**: where each link goes, how it was shown, and its warnings
-- **Domain**: optional online check of the sender or any other domain (see below)
-- **What to do**: recommended actions for the risk level
-- **History**: results saved to `history.json` in the current folder
+- Inspect sender details and SPF, DKIM, and DMARC results.
+- Review triggered rules, point values, and supporting evidence.
+- See where links point and how they were presented in the message.
+- Get practical next-step guidance based on the overall risk level.
+- Keep a local analysis history and export reports as HTML, text, or JSON.
+- Optionally check a domain's registration and mail DNS records.
 
-Export the report as HTML, text, or JSON. Switch between dark and light at the
-top right.
+> **Safety by design:** email links are not opened or fetched, attachments are not opened, and email content is not executed. The optional domain check only contacts domain registration and DNS services, and runs only when you choose it.
 
-## Check domain (optional, needs internet)
+## Get started
 
-Everything else works offline. **Check domain** performs the passive recon from
-the "Phishing Investigation" scenario on one domain:
+The app lives in the `Phishing analyzer/` directory. Open a terminal there, then run:
 
-- WHOIS (RDAP over HTTPS when port 43 is blocked): registration date, registrar
-- DNS: MX, SPF, and DMARC records
+### 1. Create and activate a virtual environment
 
-A very new domain, an unregistered one, or missing mail records add points
-(rules D001 to D005). Only registries and the DNS resolver are asked; the site
-itself is never opened. Results are saved to `domain_cache.json` and shown with
-their date when there is no connection.
+**Windows (PowerShell):**
 
-## Run tests
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+```
 
-    pytest -q
+**macOS / Linux:**
 
-## Project layout
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
 
-    analyzer/parser.py    email.parser + URL decomposition
-    analyzer/rules.py     data-driven rule table (add a Rule to extend)
-    analyzer/scoring.py   points → risk level + disclaimer
-    analyzer/history.py   append-only JSON history
-    analyzer/domain_check.py  optional WHOIS / DNS lookup
-    analyzer/export.py    JSON / TXT / HTML report writers
-    gui/main_window.py    PySide6 window
-    gui/widgets.py        risk meter, finding cards, drop-enabled editor
-    gui/theme.py          dark / light colors and stylesheet
-    samples/              synthetic benign + phishing .eml files
-    tests/                pytest coverage of parse, rules, scoring, export, GUI
+### 2. Install dependencies and launch
 
-## Safety
+```bash
+pip install -r requirements.txt
+python main.py
+```
 
-- Email analysis is static only. URLs and attachments are never fetched, rendered,
-  or executed.
-- The only network access is the **Check domain** button. It tells the registry
-  and DNS servers which domain you looked up, and it never runs by itself.
-- The risk score is an indicator, not proof of malicious intent. Rule-based
-  systems produce both false positives and false negatives.
+Python 3.10 or newer is required. PySide6 provides the desktop interface. The optional domain lookup uses dnspython.
 
-## Limitations
+## Use the app
 
-- Keyword rules are English only; Arabic phishing text is read correctly but its
-  wording is not scored.
-- `BRAND_DOMAINS` in `analyzer/rules.py` is a short list. A real regional domain
-  that is missing from it will be flagged; add it there.
-- False positives: legitimate brands sometimes use mismatched display names,
-  Reply-To addresses, or shorteners (marketing senders). Rule hits must be
-  reviewed in context.
-- False negatives: sophisticated phishing can pass every rule — good grammar,
-  no urgency, correctly signed mail, clean URL on a compromised legitimate
-  domain. Authentication passes are strong but not conclusive.
-- A score is never proof. Use it to prioritize a human decision, not replace one.
+1. Drop an `.eml` file into the window, choose **Open .eml**, or paste a complete raw email including its headers.
+2. Choose **Analyze email** to review the result.
+3. Explore the **Overview**, **Findings**, **Links**, **Domain**, **What to do**, and **History** tabs.
+4. Use the export controls to save a report as HTML, text, or JSON.
+
+Keyboard shortcuts: **Ctrl+O** opens an email file; **Ctrl+Enter** analyzes pasted email. **Samples** loads included example messages. Dark and light themes are available.
+
+## Optional domain check
+
+The **Check domain** action performs a passive lookup for a domain you choose:
+
+- Registration information through WHOIS or RDAP
+- DNS mail exchanger (MX), SPF, and DMARC records
+
+The app does not visit the domain's website. The lookup contacts registration and DNS services, so those services can see the domain being queried. Results are cached in `domain_cache.json`; cached results can be shown when offline. Email analysis itself works without an internet connection.
+
+## Project structure
+
+```text
+Phishing analyzer/
+├── analyzer/       Parsing, rules, scoring, history, domain checks, and exports
+├── gui/            PySide6 desktop interface and themes
+├── samples/        Example .eml messages for exploration
+├── tests/          Automated test suite
+├── main.py         Application entry point
+└── requirements.txt
+```
+
+The rule catalog is in `analyzer/rules.py`. Findings are intended to be reviewable: each triggered rule includes its points and evidence.
+
+## Tests
+
+From the `Phishing analyzer/` directory, install the dependencies, then run:
+
+```bash
+pytest -q
+```
+
+## Understand the result
+
+A risk score helps prioritize review; it is **not proof** that a message is malicious or safe. Rule-based analysis can produce false positives and false negatives. Check the evidence, verify important requests through a trusted channel, and follow your organization's security process.
+
+Known limitations include English-only keyword rules and a short brand-domain list. Legitimate marketing email can trigger mismatch or shortener rules, while carefully crafted phishing may avoid the current checks. SPF, DKIM, and DMARC passing are useful signals, but do not by themselves prove a message is trustworthy.
+
+## Contributing
+
+Issues and pull requests are welcome. If you report a possible bug, include the steps to reproduce it and remove any personal or sensitive email data from examples.
+
+<p align="center">
+  <a href="https://github.com/johnarmany/Phishing-Email-Analyzer/issues">💬 Ask a question or share feedback</a>
+  &nbsp;•&nbsp;
+  <a href="https://github.com/johnarmany/Phishing-Email-Analyzer">⭐ Explore the repository</a>
+</p>
